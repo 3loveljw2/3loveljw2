@@ -1,9 +1,9 @@
-# Liang JiZhou · 梁霁舟
+# Liang JiZhou
 
 [English](README.md) · [中文](README.zh-CN.md)
 
 > **16 years old · Definer of the rules for human–AI collaboration — defining the boundaries of AI, of collaboration, and of tools.**
-> **人机协作规则定义者——定义 AI 的边界、协作的边界、工具的边界。**
+> **Defining the rules of human-AI collaboration — where AI ends, where the collaboration ends, where the tool ends.**
 
 I'm Liang JiZhou, a student (physics–chemistry–biology track). I'm not content with "asking AI questions," nor with "letting AI write code" — what I do is **define how AI should be used**: where AI's boundary lies, what the rules of human–AI collaboration are, and how the boundaries of tool usage can be systematized. This is my open-source asset base: systems, methodologies, and protocols — along with the honesty that supports them: every project follows **human-led design + AI-assisted implementation**.
 
@@ -44,19 +44,19 @@ Python · AI agent workflows · Agent Skills · knowledge-base system design · 
 ## ✨ Creed
 
 > **In a world flooded with information, discernment is essential. Nothing is truly binary — I believe dynamic change is the truth.**
-> 在当今世界，在信息洪流中，人对信息应该有辨别力。任何事物都不应该二元对立，我相信动态变化才是真理。
+> In an age of information overload, discernment is the scarce skill. Nothing is binary — I believe change itself is the truth.
 
 > "AI is not an authoritative mentor, but an intimate learning partner — it offers options, and the decision always remains mine."
-> "AI 不是权威的导师，而是亲密的学习伙伴——它给选项，决策权永远在我手里。"
+> "AI is not an authoritative mentor but an intimate learning partner — it offers options; the decision is always mine."
 
 > "Sovereignty over my knowledge stays with me: data, cognition, emotions — none are handed over."
-> "知识的主权属于自己：数据、认知、情绪，都不出让。"
+> "Knowledge sovereignty belongs to the individual: data, cognition, and emotion are never handed over."
 
 > A conclusion is an entry point, not the answer.
-> 结论是入口，不是答案。
+> A conclusion is an entry point, not an answer.
 
 > The optimal is not given — it is discovered. I give you the path, and the ability to find your own.
-> 最优不是给定的，是探索出来的——给你路径，也给你找到自己路径的能力。
+> The optimum isn't given; it's explored — you get a path, and the ability to find your own.
 
 ---
 
