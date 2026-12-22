@@ -28,4 +28,4 @@ Python · Agent Skills · agent workflows · PDF rendering · data cleaning
 
 ## License
 
-Each repository states its own: MIT, CC BY 4.0, or CC BY-NC-SA 4.0.
+Each repository states its own license: MITNC-1.0 (MIT-style terms, excluding Anthropic) or CC BY-NC-SA 4.0.
