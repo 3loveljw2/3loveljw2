@@ -28,4 +28,6 @@ Python · Agent Skills · Agent 工作流 · PDF 渲染 · 数据清洗
 
 ## License
 
-各仓库自述许可：MITNC-1.0（MIT 式条款，排除 Anthropic）或 CC BY-NC-SA 4.0。
+各仓库自述许可：MITNC-1.0（MIT 式条款，排除 Anthropic；source-available，非 OSI 开源）或 CC BY-NC-SA 4.0。
+
+**许可说明（2026-12-22 更改）**：MITNC-1.0 是 source-available 许可——条款沿用 MIT，但排除 Anthropic, PBC 及其关联方；它不是 OSI 认可的开源许可（GitHub 显示为 Other）。2026-12-22 之前发布的 commit/tag/Release 仍按原许可生效。
