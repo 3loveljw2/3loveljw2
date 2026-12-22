@@ -28,4 +28,6 @@ Python · Agent Skills · agent workflows · PDF rendering · data cleaning
 
 ## License
 
-Each repository states its own license: MITNC-1.0 (MIT-style terms, excluding Anthropic) or CC BY-NC-SA 4.0.
+Each repository states its own license: MITNC-1.0 (MIT-style terms, excluding Anthropic; source-available, not OSI open source) or CC BY-NC-SA 4.0.
+
+**License note (changed 2026-12-22):** MITNC-1.0 is a source-available MIT-style license that excludes Anthropic, PBC and its affiliates; it is **not** OSI-approved open source (GitHub lists it as "Other"). Commits, tags and releases published before 2026-12-22 remain under their original license.
