@@ -36,6 +36,7 @@ Articles at [dev.to/3loveljw2](https://dev.to/3loveljw2):
 - [An identity skill gives an AI agent a role, not a script](https://dev.to/3loveljw2/an-identity-skill-gives-an-ai-agent-a-role-not-a-script-1e0j) — 2026-12-22
 - [A skill is a product, not a prompt snippet — an eight-stage SOP](https://dev.to/3loveljw2/a-skill-is-a-product-not-a-prompt-snippet-an-eight-stage-sop-3a9i) — 2026-12-22
 - [The review layer has one more seat than the diagram shows](https://dev.to/3loveljw2/the-review-layer-has-one-more-seat-than-the-diagram-shows-337m) — 2026-12-22
+- [Anthropic pulped the books, then capped the model you paid for](https://dev.to/3loveljw2/anthropic-pulped-the-books-then-capped-the-model-you-paid-for-21bg) — 2026-12-22
 
 ## Stack
 
