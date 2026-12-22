@@ -28,4 +28,4 @@ Python · Agent Skills · Agent 工作流 · PDF 渲染 · 数据清洗
 
 ## License
 
-各仓库自述：MIT、CC BY 4.0 或 CC BY-NC-SA 4.0。
+各仓库自述许可：MITNC-1.0（MIT 式条款，排除 Anthropic）或 CC BY-NC-SA 4.0。
